@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mido Store</title>
+  <style>
+    /* General Styles */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #000; /* Black background */
+      color: #fff;
+    }
+
+    /* Header & Navbar */
+    header {
+      background-color: #ff6600; /* Orange header */
+      padding: 20px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+      color: #fff;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 20px;
+    }
+
+    h2 {
+      color: #ff6600;
+      margin-bottom: 15px;
+      text-align: center;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 30px;
+      background-color: #111; /* Slightly lighter black for tables */
+    }
+
+    table, td, th {
+      border: 1px solid #ff6600;
+    }
+
+    td, th {
+      padding: 12px;
+      text-align: center;
+    }
+
+    th {
+      background-color: #ff6600;
+      color: #000;
+    }
+
+    .buy-btn {
+      background-color: #ff6600;
+      color: #000;
+      border: none;
+      padding: 8px 15px;
+      cursor: pointer;
+      font-weight: bold;
+      border-radius: 5px;
+      transition: 0.3s;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .buy-btn:hover {
+      background-color: #e65500;
+    }
+
+    /* Arabic Support */
+    .arabic {
+      direction: rtl;
+      text-align: right;
+      font-family: "Arial", sans-serif;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      td, th {
+        padding: 8px;
+        font-size: 14px;
+      }
+
+      header h1 {
+        font-size: 1.5rem;
+      }
+
+      nav a {
+        margin: 0 10px;
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Mido Store</h1>
+    <nav>
+      <a href="#prices">Prices</a>
+      <a href="#arabic">الأسعار بالعربية</a>
+    </nav>
+  </header>
+
+  <!-- Prices Section (English) -->
+  <section id="prices">
+    <h2>Price List</h2>
+
+    <!-- Netflix -->
+    <h3>Netflix Subscriptions</h3>
+    <table>
+      <tr><th>Duration</th><th>Price</th><th>Buy</th></tr>
+      <tr><td>1 Month</td><td>$1.5</td><td><a href="https://wa.me/96171176548?text=I%20want%20to%20buy%201%20month%20Netflix" class="buy-btn">Buy Now</a></td></tr>
+      <tr><td>4 Months</td><td>$5</td><td><a href="https://wa.me/96171176548?text=I%20want%20to%20buy%204%20months%20Netflix" class="buy-btn">Buy Now</a></td></tr>
+      <tr><td>1 Year</td><td>$9.5</td><td><a href="https://wa.me/96171176548?text=I%20want%20to%20buy%201%20year%20Netflix" class="buy-btn">Buy Now</a></td></tr>
+    </table>
+
+    <!-- PUBG UC -->
+    <h3>PUBG UC</h3>
+    <table>
+      <tr><th>UC</th><th>Price</th><th>Buy</th></tr>
+      <tr><td>60 UC</td><td>$1</td><td><a href="https://wa.me/96171176548?text=I%20want%20to%20buy%2060%20UC%20PUBG" class="buy-btn">Buy Now</a></td></tr>
+      <tr><td>325 UC</td><td>$5</td><td><a href="https://wa.me/96171176548?text=I%20want%20to%20buy%20325%20UC%20PUBG" class="buy-btn">Buy Now</a></td></tr>
+      <tr><td>660 UC</td><td>$10</td><td><a href="https://wa.me/96171176548?text=I%20want%20to%20buy%20660%20UC%20PUBG" class="buy-btn">Buy Now</a></td></tr>
+      <tr><td>1800 UC</td><td>$24</td><td><a href="https://wa.me/96171176548?text=I%20want%20to%20buy%201800%20UC%20PUBG" class="buy-btn">Buy Now</a></td></tr>
+      <tr><td>3800 UC</td><td>$50</td><td><a href="https://wa.me/96171176548?text=I%20want%20to%20buy%203800%20UC%20PUBG" class="buy-btn">Buy Now</a></td></tr>
+      <tr><td>8100 UC</td><td>$92</td><td><a href="https://wa.me/96171176548?text=I%20want%20to%20buy%208100%20UC%20PUBG" class="buy-btn">Buy Now</a></td></tr>
+    </table>
+  </section>
+
+  <!-- Prices Section (Arabic) -->
+  <section id="arabic" class="arabic">
+    <h2>قائمة الأسعار</h2>
+
+    <!-- Netflix -->
+    <h3>اشتراكات نتفليكس</h3>
+    <table>
+      <tr><th>المدة</th><th>السعر</th><th>شراء</th></tr>
+      <tr><td>شهر واحد</td><td>$1.5</td><td><a href="https://wa.me/96171176548?text=أريد%20شراء%20اشتراك%20Netflix%20شهر" class="buy-btn">اشتري الآن</a></td></tr>
+      <tr><td>4 أشهر</td><td>$5</td><td><a href="https://wa.me/96171176548?text=أريد%20شراء%20اشتراك%20Netflix%204%20أشهر" class="buy-btn">اشتري الآن</a></td></tr>
+      <tr><td>سنة واحدة</td><td>$9.5</td><td><a href="https://wa.me/96171176548?text=أريد%20شراء%20اشتراك%20Netflix%20سنة" class="buy-btn">اشتري الآن</a></td></tr>
+    </table>
+
+    <!-- PUBG UC -->
+    <h3>PUBG UC</h3>
+    <table>
+      <tr><th>UC</th><th>السعر</th><th>شراء</th></tr>
+      <tr><td>60 UC</td><td>$1</td><td><a href="https://wa.me/96171176548?text=أريد%20شراء%2060%20UC%20PUBG" class="buy-btn">اشتري الآن</a></td></tr>
+      <tr><td>325 UC</td><td>$5</td><td><a href="https://wa.me/96171176548?text=أريد%20شراء%20325%20UC%20PUBG" class="buy-btn">اشتري الآن</a></td></tr>
+      <tr><td>660 UC</td><td>$10</td><td><a href="https://wa.me/96171176548?text=أريد%20شراء%20660%20UC%20PUBG" class="buy-btn">اشتري الآن</a></td></tr>
+      <tr><td>1800 UC</td><td>$24</td><td><a href="https://wa.me/96171176548?text=أريد%20شراء%201800%20UC%20PUBG" class="buy-btn">اشتري الآن</a></td></tr>
+      <tr><td>3800 UC</td><td>$50</td><td><a href="https://wa.me/96171176548?text=أريد%20شراء%203800%20UC%20PUBG" class="buy-btn">اشتري الآن</a></td></tr>
+      <tr><td>8100 UC</td><td>$92</td><td><a href="https://wa.me/96171176548?text=أريد%20شراء%208100%20UC%20PUBG" class="buy-btn">اشتري الآن</a></td></tr>
+    </table>
+  </section>
+
+</body>
+</html>
